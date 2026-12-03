@@ -2,6 +2,14 @@
 
 A grab-bag of genuinely interesting resources from smaller research/notes files across the last few months.
 
+## Ruflo — agent meta-harness for Claude Code and Codex
+
+| Project | Link | Why it matters |
+|---|---|---|
+| Ruflo (formerly Claude Flow) by rUv | https://github.com/ruvnet/ruflo | Open-source (MIT) harness that sits on top of Claude Code and Codex: multi-agent swarms, sub-agent orchestration, persistent memory with vector search, hooks and an MCP server. The "spin up sub-agents for complex systems" approach mentioned in the talk. |
+
+Quick start: `claude mcp add claude-flow -- npx -y ruflo@latest mcp start`, then `npx ruflo@latest init --wizard` in your project. Like any skill or plugin, read what it installs before you run it.
+
 ## Agentic engineering — evals, observability & multi-agent workflows
 
 From `Scraping-Knowledge/tips.md` — a curated set of tips pulled from conference/YouTube talks on building and evaluating production AI agents. The source videos are themselves a great watch-list:

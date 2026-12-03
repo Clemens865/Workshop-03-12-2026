@@ -17,7 +17,7 @@ Curated resources and reference material behind **"The Terminal Is the Engine"**
 - [`agent-and-messaging-research.md`](./agent-and-messaging-research.md) — MCP/A2A/AGNTCY protocols, platform agent integrations, Matrix/E2EE messaging infra, LLM gateways & EU data residency, EU AI regulation.
 - [`austrian-gov-data-and-funding.md`](./austrian-gov-data-and-funding.md) — Austrian/Viennese open government data APIs and funding/tender sources.
 - [`apis-and-data-sources.md`](./apis-and-data-sources.md) — weather, climate, air-quality and environmental APIs.
-- [`dev-tools-and-misc.md`](./dev-tools-and-misc.md) — agentic-engineering talks, procedural Three.js character libraries, ML/vector-search papers, small web-dev toolkit.
+- [`dev-tools-and-misc.md`](./dev-tools-and-misc.md) — [Ruflo](https://github.com/ruvnet/ruflo) (multi-agent harness for Claude Code & Codex), agentic-engineering talks, procedural Three.js character libraries, ML/vector-search papers, small web-dev toolkit.
 
 ---
 
